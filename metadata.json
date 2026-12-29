@@ -1,0 +1,6 @@
+{
+  "name": "GigMate",
+  "description": "Run Your Gig Like a Business - Offline business management for gig workers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Official GigMate Circular Badge with Emerald-Teal Gradient -->
+    <path
+        android:pathData="M54,54m-44,0a44,44 0 1,1 88,0a44,44 0 1,1 -88,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10"
+                android:startY="10"
+                android:endX="98"
+                android:endY="98"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF00C853" />
+                <item android:offset="1.0" android:color="#FF00B0FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer White Ring Accent -->
+    <path
+        android:pathData="M54,54m-43,0a43,43 0 1,1 86,0a43,43 0 1,1 -86,0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#55FFFFFF" />
+
+    <!-- 1. Road Curve Swoosh -->
+    <path
+        android:pathData="M22,81 C36,90 72,90 86,81"
+        android:strokeWidth="4"
+        android:strokeColor="#A1FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- 2. Speed Lines -->
+    <path
+        android:pathData="M18,48 L30,48"
+        android:strokeWidth="3.5"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M15,58 L28,58"
+        android:strokeWidth="3.5"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- 3. Delivery Box -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,46 L43,46 L43,60 L32,60 Z" />
+
+    <!-- 4. Rider Helmet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,36m-7,0a7,7 0 1,1 14,0a7,7 0 1,1 -14,0" />
+
+    <!-- Rider Body & Forward Lean -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,42 L40,58 L50,64 L64,52 Z" />
+
+    <!-- Bike Frame & Handlebar -->
+    <path
+        android:pathData="M42,62 L68,54 L74,62"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- 5. Wheels -->
+    <!-- Rear Wheel -->
+    <path
+        android:pathData="M38,70m-10,0a10,10 0 1,1 20,0a10,10 0 1,1 -20,0"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M38,70m-4.5,0a4.5,4.5 0 1,1 9,0a4.5,4.5 0 1,1 -9,0" />
+
+    <!-- Front Wheel -->
+    <path
+        android:pathData="M74,70m-10,0a10,10 0 1,1 20,0a10,10 0 1,1 -20,0"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M74,70m-4.5,0a4.5,4.5 0 1,1 9,0a4.5,4.5 0 1,1 -9,0" />
+
+</vector>
